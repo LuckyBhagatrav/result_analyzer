@@ -1,24 +1,8 @@
-# README
-
-This README would normally document whatever steps are necessary to get the
-application up and running.
-
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+I implemented the following features end to end:-
+-API to store student test results
+-Daily statistics calculation per subject
+-Monthly average calculation based on scheduling rules
+-Background job for End of Day (EOD) processing
+-Service objects for calculation logic
+-Test coverage using RSpec
+-API testing via Postman
