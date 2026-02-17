@@ -6,3 +6,4 @@ I implemented the following features end to end:-
 -Service objects for calculation logic
 -Test coverage using RSpec
 -API testing via Postman
+-API response Screenshots are attached in Screenshot folder
