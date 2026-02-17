@@ -1,9 +1,9 @@
 FactoryBot.define do
   factory :daily_result_stat do
-    date { Date.parse("2026-02-09") }
-    subject { "Math" }
-    daily_low { 20 }
-    daily_high { 90 }
-    result_count { 50 }
+    date { Date.current - 1.day }
+    subject { %w[math science english].sample}
+    daily_low { rand(0..30) }
+    daily_high { rand(70..100) }
+    result_count { rand(1..100) }
   end
 end
